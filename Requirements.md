@@ -1,0 +1,1 @@
+This program is designed to send HTTP webhooks until they are received. It should be simple, usable as a service with any number of other programs, which might need webhooks sent.
